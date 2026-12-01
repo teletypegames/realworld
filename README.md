@@ -210,6 +210,16 @@ at exactly 2×, 640×300, with 29 pixels cut off at the top and at the bottom.
 Paint the parts that matter inside the middle 121 rows. A layer of another size
 keeps its proportions too; it is never squashed.
 
+A background may be wider than the screen, up to **960×150** (three screens:
+the game sets `SceneView: 320`, the picture width the screen shows, and
+inkwell's `Validate` refuses anything wider). Such a scene scrolls: entering
+it, the camera stands at the middle of the picture; it moves only when Paul
+walks out of the middle third of the screen, slides after him smoothly and
+stops at the picture's edges. Positions in a scene (Start, actors, hotspots,
+walkboxes, props) stay in screen pixels of the whole picture at 2×: a
+960-wide background is a world 1920 wide, and x = 1600 is near its right end.
+The HUD does not move; exits sit at the edges of the world, not of the screen.
+
 It still gives the wiki's "320×200 VGA look" brief what it was after — a low,
 wide VGA frame at an exact 2× of a 320-wide canvas — and it still keeps the
 engine's fixed **6×16** font readable, at 4% of the screen height. (At

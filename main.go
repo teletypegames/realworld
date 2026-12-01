@@ -104,6 +104,7 @@ func (chosen options) game() *inkwell.Game {
 		MaxLogLines: 64,
 		SceneRect:   inkwell.Rect(0, widget.TopBarHeight, widget.ScreenWidth, widget.HUDTop-widget.TopBarHeight),
 		SceneFit:    inkwell.FitCover,
+		SceneView:   320,
 
 		StartStage: chosen.startStage(),
 		StartScene: chosen.startScene(),
