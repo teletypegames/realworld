@@ -388,6 +388,15 @@ Adding a scene means adding `inc/content/scene/scene.<name>.go` and a
 `assets/bg/<name>.png` beside it. Nothing else moves: the scene file names its
 own picture, and nothing else does.
 
+Every picture under `assets/` is WarpEngine Paint's export of an indexed
+`.aseprite` source under `assets_src/` (at most 255 colors), drawn in LibreSprite
+or Paint; `we.paint.json` names where each one goes. Never edit an `assets/`
+image by hand: change the source and export again (WarpEngine: Export All
+Sprites, or `warpengine-paint export`); `warpengine-paint check` and the
+pipeline's `paint` step fail when an export is not what Paint writes. A new
+picture from a PNG: `warpengine-paint new assets_src/bg/<name>.aseprite --preset
+free --palette image --png <name>.png --set warpengine.export.path=assets/bg/<name>.png`.
+
 The picture is `Layers`, not one image: every layer is a full 640×380 PNG,
 transparent where what is behind it shows through, at a depth `Z`. The cast
 stands at 0, so a negative `Z` is behind every character and a positive `Z` in

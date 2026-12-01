@@ -33,7 +33,7 @@ var Alley = SceneManager.Register(&Scene{
 		{
 			Asset: &Asset{
 				Name: "alley",
-				Path: "assets/bg/alley.jpeg",
+				Path: "assets/bg/alley.png",
 			},
 			Z: -1,
 		},

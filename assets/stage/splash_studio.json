@@ -1,0 +1,38 @@
+{
+  "frames": {
+    "splash_studio 0.aseprite": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 380
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "h": 380
+      },
+      "sourceSize": {
+        "w": 640,
+        "h": 380
+      },
+      "duration": 100
+    }
+  },
+  "meta": {
+    "app": "WarpEngine Paint",
+    "version": "1",
+    "image": "splash_studio.png",
+    "format": "I8",
+    "size": {
+      "w": 640,
+      "h": 380
+    },
+    "scale": "1",
+    "frameTags": [],
+    "layers": []
+  }
+}

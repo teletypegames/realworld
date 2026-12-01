@@ -25,7 +25,7 @@ var Selector = SceneManager.Register(&Scene{
 		{
 			Asset: &Asset{
 				Name: "selector",
-				Path: "assets/bg/map.jpeg",
+				Path: "assets/bg/map.png",
 			},
 			Z: -1,
 		},

@@ -27,7 +27,7 @@ var Paul = CharacterManager.Register(&Character{
 		inkwell.PoseIdle: &inkwell.Sprite{
 			Sheet: &inkwell.Asset{
 				Name: "paul-sprite",
-				Path: "assets/sprite/paul.jpeg",
+				Path: "assets/sprite/paul.png",
 			},
 			Faces: inkwell.FacingRight,
 		},

@@ -1,0 +1,40 @@
+{
+  "colors": {
+    "c64": {}
+  },
+  "exports": {
+    "assets_src/bg/airport_take_off.aseprite": {
+      "path": "assets/bg/airport_take_off.png"
+    },
+    "assets_src/bg/airport_take_on.aseprite": {
+      "path": "assets/bg/airport_take_on.png"
+    },
+    "assets_src/bg/alley.aseprite": {
+      "path": "assets/bg/alley.png"
+    },
+    "assets_src/bg/bus.aseprite": {
+      "path": "assets/bg/bus.png"
+    },
+    "assets_src/bg/map.aseprite": {
+      "path": "assets/bg/map.png"
+    },
+    "assets_src/bg/noodle_house_open.aseprite": {
+      "path": "assets/bg/noodle_house_open.png"
+    },
+    "assets_src/bg/noodle_house_police.aseprite": {
+      "path": "assets/bg/noodle_house_police.png"
+    },
+    "assets_src/bg/paul_door.aseprite": {
+      "path": "assets/bg/paul_door.png"
+    },
+    "assets_src/sprite/aircraft.aseprite": {
+      "path": "assets/sprite/aircraft.png"
+    },
+    "assets_src/sprite/paul.aseprite": {
+      "path": "assets/sprite/paul.png"
+    },
+    "assets_src/stage/splash_studio.aseprite": {
+      "path": "assets/stage/splash_studio.png"
+    }
+  }
+}

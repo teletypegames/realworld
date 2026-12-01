@@ -17,7 +17,7 @@ var AircraftTakeoff = SceneManager.Register(&Scene{
 		{
 			Asset: &Asset{
 				Name: "aircraft_takeoff",
-				Path: "assets/bg/airport_take_off.jpeg",
+				Path: "assets/bg/airport_take_off.png",
 			},
 			Z: -1,
 		},

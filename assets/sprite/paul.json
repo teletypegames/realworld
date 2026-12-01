@@ -1,0 +1,38 @@
+{
+  "frames": {
+    "paul 0.aseprite": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 1408,
+        "h": 768
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1408,
+        "h": 768
+      },
+      "sourceSize": {
+        "w": 1408,
+        "h": 768
+      },
+      "duration": 100
+    }
+  },
+  "meta": {
+    "app": "WarpEngine Paint",
+    "version": "1",
+    "image": "paul.png",
+    "format": "I8",
+    "size": {
+      "w": 1408,
+      "h": 768
+    },
+    "scale": "1",
+    "frameTags": [],
+    "layers": []
+  }
+}
