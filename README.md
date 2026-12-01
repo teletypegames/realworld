@@ -438,6 +438,18 @@ PoseTalk: &inkwell.SpriteAnimation{Sheet: paulSheet, Data: paulData, Tag: "talk"
 JSON brings its own direction. inkwell's `Validate` fails on a tag the JSON
 does not have and on a strip whose width the frame count does not divide.
 
+A picture can be several sheets on top of each other. `Layers` on an
+`inkwell.Sprite` or an `inkwell.SpriteAnimation` lists further PNGs the size
+of `Sheet` — plain pictures, or multi-phase strips cut into the same frames —
+drawn over it in order, on the same clock, mirrored with it: a body, the coat
+over it and the eyes on top, each redrawn on its own.
+
+```go
+PoseWalk: &inkwell.SpriteAnimation{Sheet: paulWalkBody, Layers: []*inkwell.Asset{paulWalkCoat, paulWalkEyes}, Frames: 8, FPS: 12},
+```
+
+`Validate` fails on a layer that is not the size of its sheet.
+
 The picture is `Layers`, not one image: every layer is a 320×150 PNG,
 transparent where what is behind it shows through, at a depth `Z`. The cast
 stands at 0, so a negative `Z` is behind every character and a positive `Z` in
