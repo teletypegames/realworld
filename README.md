@@ -398,6 +398,22 @@ pipeline's `paint` step fail when an export is not what Paint writes. A new
 picture from a PNG: `warpengine-paint new assets_src/bg/<name>.aseprite --preset
 free --palette image --png <name>.png --set warpengine.export.path=assets/bg/<name>.png`.
 
+Everything but a background can move. An animation is drawn in LibreSprite or
+Paint as frames side by side; Paint's export writes the strip (one row) and an
+Aseprite JSON beside it with every frame's duration and the tags. A character
+pose, an item, a layer above the background or a `Prop` (a picture placed at a
+point of a scene) takes an `inkwell.Animation`, counted in code or read from
+that JSON:
+
+```go
+PoseWalk: &inkwell.Animation{Sheet: &inkwell.Asset{Name: "paul-walk", Path: "assets/sprite/paul_walk.png"}, Frames: 8, FPS: 12},
+PoseTalk: &inkwell.Animation{Sheet: paulSheet, Data: paulData, Tag: "talk"}, // frames and timing from the JSON
+```
+
+`Mode` is `PlayLoop` (the default), `PlayOnce` or `PlayPingPong`; a tag in the
+JSON brings its own direction. inkwell's `Validate` fails on a tag the JSON
+does not have and on a strip whose width the frame count does not divide.
+
 The picture is `Layers`, not one image: every layer is a 320×150 PNG,
 transparent where what is behind it shows through, at a depth `Z`. The cast
 stands at 0, so a negative `Z` is behind every character and a positive `Z` in

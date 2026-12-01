@@ -4,10 +4,14 @@ import (
 	inkwell "git.teletypegames.org/engines/inkwell"
 )
 
-var aircraftSprite = &inkwell.Sprite{
+var aircraftSprite = &inkwell.Animation{
 	Sheet: &inkwell.Asset{
 		Name: "aircraft",
 		Path: "assets/sprite/aircraft.png",
+	},
+	Data: &inkwell.Asset{
+		Name: "aircraft-data",
+		Path: "assets/sprite/aircraft.json",
 	},
 	Faces: inkwell.FacingRight,
 }
@@ -18,7 +22,7 @@ var Aircraft = CharacterManager.Register(&Character{
 		{Lang: "en", Text: "aircraft"},
 		{Lang: "hu", Text: "repülőgép"},
 	},
-	Poses: map[inkwell.Pose]*inkwell.Sprite{
+	Poses: map[inkwell.Pose]inkwell.Picture{
 		inkwell.PoseIdle: aircraftSprite,
 		inkwell.PoseWalk: aircraftSprite,
 	},

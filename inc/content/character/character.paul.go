@@ -1,8 +1,8 @@
 package character
 
 import (
-	"realworld/inc/system/theme"
 	inkwell "git.teletypegames.org/engines/inkwell"
+	"realworld/inc/system/theme"
 )
 
 var Paul = CharacterManager.Register(&Character{
@@ -23,11 +23,15 @@ var Paul = CharacterManager.Register(&Character{
 		Y: 232,
 	},
 	SpeechColor: theme.Ink,
-	Poses: map[inkwell.Pose]*inkwell.Sprite{
-		inkwell.PoseIdle: &inkwell.Sprite{
+	Poses: map[inkwell.Pose]inkwell.Picture{
+		inkwell.PoseIdle: &inkwell.Animation{
 			Sheet: &inkwell.Asset{
 				Name: "paul-sprite",
 				Path: "assets/sprite/paul.png",
+			},
+			Data: &inkwell.Asset{
+				Name: "paul-data",
+				Path: "assets/sprite/paul.json",
 			},
 			Faces: inkwell.FacingRight,
 		},
