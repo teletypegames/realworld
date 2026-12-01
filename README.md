@@ -426,12 +426,12 @@ Everything but a background can move. An animation is drawn in LibreSprite or
 Paint as frames side by side; Paint's export writes the strip (one row) and an
 Aseprite JSON beside it with every frame's duration and the tags. A character
 pose, an item, a layer above the background or a `Prop` (a picture placed at a
-point of a scene) takes an `inkwell.Animation`, counted in code or read from
+point of a scene) takes a `inkwell.SpriteAnimation`, counted in code or read from
 that JSON:
 
 ```go
-PoseWalk: &inkwell.Animation{Sheet: &inkwell.Asset{Name: "paul-walk", Path: "assets/sprite/paul_walk.png"}, Frames: 8, FPS: 12},
-PoseTalk: &inkwell.Animation{Sheet: paulSheet, Data: paulData, Tag: "talk"}, // frames and timing from the JSON
+PoseWalk: &inkwell.SpriteAnimation{Sheet: &inkwell.Asset{Name: "paul-walk", Path: "assets/sprite/paul_walk.png"}, Frames: 8, FPS: 12},
+PoseTalk: &inkwell.SpriteAnimation{Sheet: paulSheet, Data: paulData, Tag: "talk"}, // frames and timing from the JSON
 ```
 
 `Mode` is `PlayLoop` (the default), `PlayOnce` or `PlayPingPong`; a tag in the

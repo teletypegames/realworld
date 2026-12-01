@@ -24,7 +24,7 @@ var Paul = CharacterManager.Register(&Character{
 	},
 	SpeechColor: theme.Ink,
 	Poses: map[inkwell.Pose]inkwell.Picture{
-		inkwell.PoseIdle: &inkwell.Animation{
+		inkwell.PoseIdle: &inkwell.SpriteAnimation{
 			Sheet: &inkwell.Asset{
 				Name: "paul-sprite",
 				Path: "assets/sprite/paul.png",

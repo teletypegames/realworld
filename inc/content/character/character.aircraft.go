@@ -4,7 +4,7 @@ import (
 	inkwell "git.teletypegames.org/engines/inkwell"
 )
 
-var aircraftSprite = &inkwell.Animation{
+var aircraftSprite = &inkwell.SpriteAnimation{
 	Sheet: &inkwell.Asset{
 		Name: "aircraft",
 		Path: "assets/sprite/aircraft.png",
