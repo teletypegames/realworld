@@ -422,6 +422,9 @@ pipeline's `paint` step fail when an export is not what Paint writes. A new
 picture from a PNG: `warpengine-paint new assets_src/bg/<name>.aseprite --preset
 free --palette image --png <name>.png --set warpengine.export.path=assets/bg/<name>.png`.
 
+`docs/GRAPHICS.md` is the tutorial for wide scenes, animation and Paul in
+layers.
+
 Everything but a background can move. An animation is drawn in LibreSprite or
 Paint as frames side by side; Paint's export writes the strip (one row) and an
 Aseprite JSON beside it with every frame's duration and the tags. A character
