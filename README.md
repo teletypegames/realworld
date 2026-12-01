@@ -220,6 +220,12 @@ walkboxes, props) stay in screen pixels of the whole picture at 2×: a
 960-wide background is a world 1920 wide, and x = 1600 is near its right end.
 The HUD does not move; exits sit at the edges of the world, not of the screen.
 
+A script can take the camera over: `inkwell.CameraScroll(speed)` starts it
+moving (negative is to the left) until the edge, `inkwell.CameraHold()` stops
+it, `inkwell.CameraPanTo(x, speed)` brings world point x to the middle of the
+screen and waits until it is there, and `inkwell.CameraFollow()` gives it back
+to Paul. Entering a scene always gives it back.
+
 It still gives the wiki's "320×200 VGA look" brief what it was after — a low,
 wide VGA frame at an exact 2× of a 320-wide canvas — and it still keeps the
 engine's fixed **6×16** font readable, at 4% of the screen height. (At
