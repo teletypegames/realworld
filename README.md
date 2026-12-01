@@ -27,6 +27,7 @@ go run .                   # the two splash cards, then the main menu
 go run . -lang hu          # the same game in Hungarian, for this run only
 go run . -scene alley      # straight into the alley (beat 3), no main menu
 go run . -scene selector   # the location selector: the map the city hangs off
+go run . -scene camera_test  # a 960-wide test scene for the scrolling camera
 go run . -debug            # with the debug menu on d — see The debug menu below
 go run . -explore          # the entity explorer instead of the game — see below
 ```
@@ -225,6 +226,13 @@ moving (negative is to the left) until the edge, `inkwell.CameraHold()` stops
 it, `inkwell.CameraPanTo(x, speed)` brings world point x to the middle of the
 screen and waits until it is there, and `inkwell.CameraFollow()` gives it back
 to Paul. Entering a scene always gives it back.
+
+`camera_test` is a scene for trying all of this: a 960×150 test background
+(`assets_src/bg/camera_test.aseprite`) with a tick and a number every 80
+pixels and red lines on the thirds, Paul in the middle of a floor as wide as
+the world, and a "camera tour" hotspot in the middle whose Use pans to the
+left edge, then the right, then gives the camera back. Nothing leads to it,
+so it is not on the map; only `-scene camera_test` starts in it.
 
 It still gives the wiki's "320×200 VGA look" brief what it was after — a low,
 wide VGA frame at an exact 2× of a 320-wide canvas — and it still keeps the

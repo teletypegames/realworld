@@ -15,6 +15,9 @@
     "assets_src/bg/bus.aseprite": {
       "path": "assets/bg/bus.png"
     },
+    "assets_src/bg/camera_test.aseprite": {
+      "path": "assets/bg/camera_test.png"
+    },
     "assets_src/bg/map.aseprite": {
       "path": "assets/bg/map.png"
     },
