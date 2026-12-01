@@ -199,15 +199,16 @@ which is what makes it closable once one starts.
 
 ## Layout
 
-Internal resolution is **640×380**: the size of one painted background.
-Integer scaling only; the window opens at 2×.
+Internal resolution is **640×380**. Integer scaling only; the window opens at 2×.
 
-That size is not a taste call. inkwell scales a scene background over the
-*whole* screen (`core.engine.go`), not over the region the HUD leaves free — so
-at any screen size other than the art's own, every painting is squashed to fit.
-The deck is drawn at 640×380, so the screen is 640×380 and the art lands pixel
-for pixel. Nothing enforces it — correctness here is checked by looking at the
-game — so a background of any other size will simply come out squashed.
+A scene background is **320×150** pixel art (an indexed `.aseprite` under
+`assets_src/bg/`, at most 255 colors). The game sets inkwell's
+`SceneFit: inkwell.FitCover`, so every layer is scaled by the same factor on
+both axes to cover the scene area — the strip between the top bar and the HUD,
+640×242 — centred, and what falls outside is cut off: at 320 wide it is drawn
+at exactly 2×, 640×300, with 29 pixels cut off at the top and at the bottom.
+Paint the parts that matter inside the middle 121 rows. A layer of another size
+keeps its proportions too; it is never squashed.
 
 It still gives the wiki's "320×200 VGA look" brief what it was after — a low,
 wide VGA frame at an exact 2× of a 320-wide canvas — and it still keeps the
@@ -397,7 +398,7 @@ pipeline's `paint` step fail when an export is not what Paint writes. A new
 picture from a PNG: `warpengine-paint new assets_src/bg/<name>.aseprite --preset
 free --palette image --png <name>.png --set warpengine.export.path=assets/bg/<name>.png`.
 
-The picture is `Layers`, not one image: every layer is a full 640×380 PNG,
+The picture is `Layers`, not one image: every layer is a 320×150 PNG,
 transparent where what is behind it shows through, at a depth `Z`. The cast
 stands at 0, so a negative `Z` is behind every character and a positive `Z` in
 front of every character. The background is the layer at -1, which everybody
