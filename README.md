@@ -79,7 +79,7 @@ make clean
 
 CI is Woodpecker; `.woodpecker.yaml` only names the platform, and the update
 server serves the actual pipeline (`GET /build/config?platform=ebitengine`).
-Release metadata lives in `metadata.json`.
+Release metadata lives in `we.metadata.json`.
 
 | Control | |
 |---|---|
