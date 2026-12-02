@@ -2,7 +2,8 @@
 
 How Underwater Sun Rising draws a scene wider than the screen, how a picture
 moves, and how Paul can be built from several layers. Each part explains how
-it works, then walks through doing it. It needs inkwell v0.10.0 or later.
+it works, then walks through doing it. It needs inkwell v0.11.0 or later. The numbers in it (320×150 art, 2×,
+960 at most) are this game's settings. inkwell has none built in.
 
 All art is made the one allowed way. Each picture is an indexed `.aseprite`
 file under `assets_src/`, drawn in LibreSprite or the Toolbox's WarpEngine
@@ -36,7 +37,11 @@ only 242 tall. The 29 screen pixels above and below are cut, which is about
 **14.5 rows of the art at the top and at the bottom**. Keep anything that
 matters, such as a sign, a face or a number, between **rows 15 and 135**.
 
-**The width.** `SceneView: 320` is the art width one screen shows. A
+**The width.** These limits are Underwater Sun Rising's, set in the `Game`
+literal in `main.go`, not inkwell's: `SceneView: 320` is the art width one
+screen shows, and `MaxSceneWidth: 960` is the widest background `Validate`
+lets through. inkwell takes any resolution and any ratio. Another game sets
+its own numbers, or no `MaxSceneWidth` at all for no limit. In this game a
 background can be:
 
 | Width of the art | What happens |
@@ -44,7 +49,7 @@ background can be:
 | 320 | One screen. The camera never moves. |
 | 321–960 | The scene scrolls. 960 is three screens, the maximum. |
 | narrower than 320 | Centred, with the theme's backdrop beside it. |
-| wider than 960 | `Validate` fails with `ErrBadPicture` and the game does not start. |
+| wider than 960 | Above `MaxSceneWidth`: `Validate` fails with `ErrBadPicture` and the game does not start. |
 
 **World coordinates.** Every position in a scene file is measured in screen
 pixels across the *whole* picture at 2×: actor positions, `Start`, hotspot

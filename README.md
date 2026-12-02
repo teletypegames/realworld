@@ -211,9 +211,11 @@ at exactly 2×, 640×300, with 29 pixels cut off at the top and at the bottom.
 Paint the parts that matter inside the middle 121 rows. A layer of another size
 keeps its proportions too; it is never squashed.
 
-A background may be wider than the screen, up to **960×150** (three screens:
-the game sets `SceneView: 320`, the picture width the screen shows, and
-inkwell's `Validate` refuses anything wider). Such a scene scrolls: entering
+A background may be wider than the screen, up to **960×150** — three
+screens. Both numbers are this game's, set in the `Game` literal:
+`SceneView: 320` is the picture width one screen shows, and
+`MaxSceneWidth: 960` is the widest background inkwell's `Validate` lets
+through. inkwell itself has no limit, and another game picks its own. Such a scene scrolls: entering
 it, the camera stands at the middle of the picture; it moves only when Paul
 walks out of the middle third of the screen, slides after him smoothly and
 stops at the picture's edges. Positions in a scene (Start, actors, hotspots,

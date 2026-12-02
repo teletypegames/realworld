@@ -96,15 +96,16 @@ func (chosen options) flags() []string {
 
 func (chosen options) game() *inkwell.Game {
 	return inkwell.New(inkwell.Game{
-		Title:       "Underwater Sun Rising",
-		App:         "realworld",
-		Width:       widget.ScreenWidth,
-		Height:      widget.ScreenHeight,
-		WindowScale: 2,
-		MaxLogLines: 64,
-		SceneRect:   inkwell.Rect(0, widget.TopBarHeight, widget.ScreenWidth, widget.HUDTop-widget.TopBarHeight),
-		SceneFit:    inkwell.FitCover,
-		SceneView:   320,
+		Title:         "Underwater Sun Rising",
+		App:           "realworld",
+		Width:         widget.ScreenWidth,
+		Height:        widget.ScreenHeight,
+		WindowScale:   2,
+		MaxLogLines:   64,
+		SceneRect:     inkwell.Rect(0, widget.TopBarHeight, widget.ScreenWidth, widget.HUDTop-widget.TopBarHeight),
+		SceneFit:      inkwell.FitCover,
+		SceneView:     320,
+		MaxSceneWidth: 960,
 
 		StartStage: chosen.startStage(),
 		StartScene: chosen.startScene(),
