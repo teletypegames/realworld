@@ -4,20 +4,20 @@
       "frame": {
         "x": 0,
         "y": 0,
-        "w": 1408,
-        "h": 768
+        "w": 262,
+        "h": 678
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1408,
-        "h": 768
+        "w": 262,
+        "h": 678
       },
       "sourceSize": {
-        "w": 1408,
-        "h": 768
+        "w": 262,
+        "h": 678
       },
       "duration": 100
     }
@@ -28,8 +28,8 @@
     "image": "paul.png",
     "format": "I8",
     "size": {
-      "w": 1408,
-      "h": 768
+      "w": 262,
+      "h": 678
     },
     "scale": "1",
     "frameTags": [],
