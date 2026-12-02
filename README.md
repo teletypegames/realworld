@@ -233,7 +233,11 @@ to Paul. Entering a scene always gives it back.
 (`assets_src/bg/camera_test.aseprite`) with a tick and a number every 80
 pixels and red lines on the thirds, Paul in the middle of a floor as wide as
 the world, and a "camera tour" hotspot in the middle whose Use pans to the
-left edge, then the right, then gives the camera back. Nothing leads to it,
+left edge, then the right, then gives the camera back. The scene also shows
+that the whole world is a scene, not only its picture: Norman stands two
+screens to the right (Talk), a breakfast box lies at the far left (Take), and
+the exit to the alley is on the right edge of the world — none of them on
+screen when the scene opens. Nothing leads to it,
 so it is not on the map; only `-scene camera_test` starts in it.
 
 It still gives the wiki's "320×200 VGA look" brief what it was after — a low,

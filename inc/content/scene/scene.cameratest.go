@@ -4,6 +4,7 @@ import (
 	inkwell "git.teletypegames.org/engines/inkwell"
 
 	"realworld/inc/content/character"
+	"realworld/inc/content/item"
 )
 
 var CameraTest = SceneManager.Register(&Scene{
@@ -32,8 +33,48 @@ var CameraTest = SceneManager.Register(&Scene{
 				Y: 232,
 			},
 		},
+		{
+			Character: character.Norman,
+			At: Point{
+				X: 1700,
+				Y: 236,
+			},
+		},
 	},
 	Hotspots: []Hotspot{
+		{
+			Name: "norman",
+			Label: Text{
+				{Lang: "en", Text: "Norman"},
+				{Lang: "hu", Text: "Norman"},
+			},
+			Area: inkwell.Rect(1680, 160, 40, 80),
+			OnTalk: character.Norman.Say(Text{
+				{Lang: "en", Text: "You found me. I stand two screens to the right."},
+				{Lang: "hu", Text: "Megtaláltál. Két képernyővel jobbra állok."},
+			}),
+		},
+		{
+			Name: "breakfast_box",
+			Label: Text{
+				{Lang: "en", Text: "breakfast box"},
+				{Lang: "hu", Text: "reggelis doboz"},
+			},
+			Area: inkwell.Rect(180, 200, 48, 32),
+			OnTake: inkwell.If(inkwell.HasItem(item.BreakfastBox),
+				character.Paul.Say(Text{
+					{Lang: "en", Text: "I already have it."},
+					{Lang: "hu", Text: "Már nálam van."},
+				}),
+				inkwell.Seq(
+					inkwell.Give(item.BreakfastBox),
+					character.Paul.Say(Text{
+						{Lang: "en", Text: "A box at the far left of the world. Mine now."},
+						{Lang: "hu", Text: "Egy doboz a világ bal szélén. Most már az enyém."},
+					}),
+				),
+			),
+		},
 		{
 			Name: "left_edge",
 			Label: Text{
@@ -73,3 +114,14 @@ var CameraTest = SceneManager.Register(&Scene{
 		},
 	},
 })
+
+var _ = CameraTest.Leads(
+	Exit{
+		To: Alley,
+		Label: Text{
+			{Lang: "en", Text: "the alley"},
+			{Lang: "hu", Text: "a sikátor"},
+		},
+		Side: inkwell.ExitRight,
+	},
+)
