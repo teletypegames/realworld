@@ -24,16 +24,17 @@ var Paul = CharacterManager.Register(&Character{
 	},
 	SpeechColor: theme.Ink,
 	Poses: map[inkwell.Pose]inkwell.Picture{
-		inkwell.PoseIdle: &inkwell.SpriteAnimation{
+    	inkwell.PoseWalk: &inkwell.SpriteAnimation{
 			Sheet: &inkwell.Asset{
-				Name: "paul-sprite",
-				Path: "assets/sprite/paul.png",
+				Name: "paul-walk-left",
+				Path: "assets/paul_walk_left.indexed.png",
 			},
 			Data: &inkwell.Asset{
-				Name: "paul-data",
-				Path: "assets/sprite/paul.json",
+				Name: "paul-walk-left-data",
+				Path: "assets/paul_walk_left.indexed.json",
 			},
-			Faces: inkwell.FacingRight,
+			Tag:   "walk",
+			Faces: inkwell.FacingLeft,
 		},
 	},
 })

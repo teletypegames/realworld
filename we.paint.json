@@ -3,6 +3,12 @@
     "c64": {}
   },
   "exports": {
+    "assets/sprite/paul_walk_down.indexed.aseprite": {
+      "path": "assets/paul_walk_down.indexed.png"
+    },
+    "assets/sprite/paul_walk_left.indexed.aseprite": {
+      "path": "assets/paul_walk_left.indexed.png"
+    },
     "assets_src/bg/airport_take_off.aseprite": {
       "path": "assets/bg/airport_take_off.png"
     },
