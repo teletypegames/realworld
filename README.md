@@ -817,10 +817,6 @@ field in a literal:
 | nothing yet — a Steam layer would have been a widget that ticks under a script and a `Store` swapped in before `Run` by hand | `inkwell.Extension`, started before the settings are read, ticked every frame, stopped after the loop; `Game.SystemLang`; `inkwell/steam`, the one extension the engine ships |
 | nothing yet — an achievement would have been a flag watched by a Steam-only trigger | `inkwell.Achievement`, content with a `When`, reported to every `Unlocker` among the extensions |
 
-Also: the inkwell README gives the module path as
-`git.teletypegames.org/games/inkwell`; the real path per its `go.mod` is
-`git.teletypegames.org/engines/inkwell`.
-
 ## Sprites
 
 Nobody in the deck has artwork yet, so every character is the engine's

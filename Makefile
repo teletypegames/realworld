@@ -16,7 +16,7 @@ OUTPUT_WASM = $(DIST_DIR)/$(WASM_NAME)
 OUTPUT_JS   = $(DIST_DIR)/wasm_exec.js
 OUTPUT_ZIP  = $(PROJECT)-$(VERSION).html.zip
 
-INDEX_HTML_URL = https://git.teletypegames.org/tools/ebitengine-tools/raw/branch/master/web/index.html
+INDEX_HTML_URL = https://git.teletypegames.org/build/ebitengine-tools/raw/branch/master/web/index.html
 
 all: build
 
